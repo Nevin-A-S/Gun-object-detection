@@ -1,0 +1,6 @@
+pandas
+numpy
+setuptools
+kagglehub
+opencv-python
+albumentations
